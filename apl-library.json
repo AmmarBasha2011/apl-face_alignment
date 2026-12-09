@@ -1,20 +1,20 @@
 {
-  "name": "face_alignment",
-  "package": "face_alignment",
-  "version": "1.0.0",
-  "title": "مكتبة face_alignment — مكتبة face_alignment للغة APL للغة APL",
-  "description": "مكتبة face_alignment للغة APL. كلمات عربية للغة APL تلف حزمة face_alignment.",
-  "entry": "face_alignment_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "face_alignment"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "face_alignment"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-face_alignment"
+ "name": "face_alignment",
+ "package": "face_alignment",
+ "version": "1.0.0",
+ "title": "مكتبة face_alignment للغة APL",
+ "description": "مكتبة face_alignment للغة APL. كلمات عربية للغة APL تلف حزمة face_alignment.",
+ "entry": "face_alignment_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "face_alignment"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "face_alignment"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-face_alignment"
 }
