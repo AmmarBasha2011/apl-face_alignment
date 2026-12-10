@@ -3,7 +3,7 @@
  "package": "face_alignment",
  "version": "1.0.0",
  "title": "مكتبة face_alignment للغة APL",
- "description": "مكتبة face_alignment للغة APL. كلمات عربية للغة APL تلف حزمة face_alignment.",
+ "description": "كشف معالم الوجه ثنائية وثلاثية الأبعاد بأسماء عربية: المعالجة الفردية والدفعات.",
  "entry": "face_alignment_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
